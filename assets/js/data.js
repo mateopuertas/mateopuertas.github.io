@@ -70,7 +70,7 @@ window.PORTFOLIO = {
       duree: "33 s",
       format: "16:9 · 1080p 60 i/s",
       role: "Script, design, animation et montage son",
-      equipe: "Seul · projet de cours",
+      equipe: "Seul · projet de cours · noté 20/20",
       outils: ["After Effects", "Premiere Pro", "ElevenLabs"],
       statut: "",
       video: "assets/videos/alternance-iut.mp4",
@@ -81,7 +81,7 @@ window.PORTFOLIO = {
         { titre: "Le message", texte: "Montrer à un chef d'entreprise, en une demi-minute, ce que coûte vraiment un alternant : la formation prise en charge, la participation qui reste, et l'aide de l'État." },
         { titre: "Mes choix", texte: "J'adore les vidéos de présentation de logiciels, façon Apple : des interfaces propres qui s'animent, des chiffres qui défilent, un curseur qui clique. J'ai repris l'orange, le bleu et le rose du logo du BUT MMI pour rester dans l'identité de la formation." },
         { titre: "Le son", texte: "Voix off générée avec ElevenLabs et musique libre de droits, calées sur l'animation dans Premiere Pro." },
-        { titre: "Le résultat", texte: "Environ 10 heures de travail, du script à l'export. La vidéo vient d'être rendue : la note sera ajoutée ici dès que je l'aurai." },
+        { titre: "Le résultat", texte: "Environ 10 heures de travail, du script à l'export, et un 20/20 à la clé." },
       ],
       galerie: [
         { src: "assets/img/galerie/alternance-iut-1.jpg", legende: "Le calculateur : le coût de la formation tombe à 0 €" },
