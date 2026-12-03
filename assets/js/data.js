@@ -15,7 +15,7 @@ window.PORTFOLIO = {
     email: "puertasmateo.pro@gmail.com",
     linkedin: "https://www.linkedin.com/in/mat%C3%A9o-puertas/",
     youtube: "https://www.youtube.com/@dingofps1",
-    disponibilite: "Stage · avril → juin 2027",
+    disponibilite: "Stage · 5 avril → 18 juin 2027",
     ville: "Béziers",
 
     // Statistiques YouTube en temps réel (facultatif) :

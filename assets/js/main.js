@@ -745,7 +745,7 @@
   function initContact() {
     const mail = (D.site && D.site.email) || 'puertasmateo.pro@gmail.com';
     $$('[data-mail-text]').forEach(e => { e.textContent = mail; });
-    $$('[data-mailto]').forEach(a => { a.href = `mailto:${mail}?subject=${encodeURIComponent('Stage avril–juin 2027')}`; });
+    $$('[data-mailto]').forEach(a => { a.href = `mailto:${mail}?subject=${encodeURIComponent('Stage du 5 avril au 18 juin 2027')}`; });
     const btn = $('[data-copy-mail]');
     if (btn) btn.addEventListener('click', async () => {
       try {
