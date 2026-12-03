@@ -547,7 +547,11 @@ section { position: relative; }
 .tool__ic--pr { background: #1d0b3a; color: #b6a9ff; }
 .tool__ic--ps { background: #071d33; color: #6fc7ff; }
 .tool__ic--ai { background: #2b1300; color: #ff9a00; }
-.tool__ic--cl { background: #2a1610; color: #d97757; font-size: 15px; }
+.tool__ic svg { width: 17px; height: 17px; fill: currentColor; }
+.tool__ic--cl { background: #2a1610; color: #d97757; }
+.tool__ic--gpt { background: #0d0d0d; color: #fff; }
+.tool__ic--el { background: #0d0d0d; color: #fff; }
+.tool__ic--el svg { width: 14px; height: 14px; }
 .path { margin-top: 56px; }
 .path ul { list-style: none; margin: 0; padding: 0; position: relative; }
 .path ul::before { content: ""; position: absolute; left: 5px; top: 8px; bottom: 8px; width: 1px; background: var(--line); }
